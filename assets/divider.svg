@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="img" aria-label="Divider">
+  <defs>
+    <linearGradient id="div" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#eab308" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="80" y1="12" x2="920" y2="12" stroke="url(#div)" stroke-width="1.2"/>
+  <circle cx="500" cy="12" r="3.2" fill="none" stroke="#eab308" stroke-width="1.2"/>
+  <circle cx="500" cy="12" r="1.2" fill="#2dd4bf"/>
+</svg>
